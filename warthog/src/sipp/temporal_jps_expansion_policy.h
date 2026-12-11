@@ -19,6 +19,7 @@
 #include "sipp/jpst_locator.h"
 #include "sipp/jpst_gridmap.h"
 #include "util/arraylist.h"
+#include <cstdint>
 
 namespace warthog
 {

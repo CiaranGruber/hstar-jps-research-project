@@ -13,6 +13,7 @@
 #include "helpers.h"
 
 #include <cstdlib>
+#include <cstdint>
 
 namespace warthog
 {

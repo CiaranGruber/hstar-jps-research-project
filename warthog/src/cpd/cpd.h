@@ -19,6 +19,7 @@
 #include "search_node.h"
 #include "timer.h"
 #include "zero_heuristic.h"
+#include <cstdint>
 
 namespace warthog
 {

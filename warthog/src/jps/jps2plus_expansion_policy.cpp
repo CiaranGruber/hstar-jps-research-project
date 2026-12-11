@@ -1,4 +1,5 @@
 #include "jps2plus_expansion_policy.h"
+#include <cstdint>
 
 warthog::jps2plus_expansion_policy::jps2plus_expansion_policy(warthog::gridmap* map)
     : expansion_policy(map->height() * map->width())

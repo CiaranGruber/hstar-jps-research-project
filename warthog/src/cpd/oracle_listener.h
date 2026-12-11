@@ -3,6 +3,7 @@
 
 #include "cpd.h"
 #include "graph_oracle.h"
+#include <cstdint>
 
 namespace warthog
 {

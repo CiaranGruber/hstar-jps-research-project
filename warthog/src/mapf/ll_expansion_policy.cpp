@@ -6,6 +6,7 @@
 #include "time_constraints.h"
 
 #include <algorithm>
+#include <cstdint>
 
 using namespace warthog::cbs;
 

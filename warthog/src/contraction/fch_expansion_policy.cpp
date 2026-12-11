@@ -2,6 +2,7 @@
 #include "fch_expansion_policy.h"
 #include "xy_graph.h"
 #include "search_node.h"
+#include <cstdint>
 
 warthog::fch_expansion_policy::fch_expansion_policy(
         warthog::ch::ch_data* chd) 

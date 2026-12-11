@@ -1,4 +1,5 @@
 #include "sipp/temporal_jps_expansion_policy.h"
+#include <cstdint>
 
 warthog::temporal_jps_expansion_policy::temporal_jps_expansion_policy(
     warthog::jpst_gridmap* jpst_gm) : jpst_gm_(jpst_gm)

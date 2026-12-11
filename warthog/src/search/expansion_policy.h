@@ -18,6 +18,7 @@
 #include "problem_instance.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

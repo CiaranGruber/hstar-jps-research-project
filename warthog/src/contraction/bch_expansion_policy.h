@@ -20,6 +20,7 @@
 #include "xy_graph.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog{
 

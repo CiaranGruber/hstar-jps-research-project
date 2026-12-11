@@ -14,6 +14,7 @@
 
 #include <cassert>
 #include <iostream>
+#include <cstdint>
 
 namespace warthog
 {

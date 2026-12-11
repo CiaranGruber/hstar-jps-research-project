@@ -2,6 +2,7 @@
 #include "contraction.h"
 #include "problem_instance.h"
 #include "search_node.h"
+#include <cstdint>
 
 warthog::bch_expansion_policy::bch_expansion_policy(
         warthog::graph::xy_graph* g, 

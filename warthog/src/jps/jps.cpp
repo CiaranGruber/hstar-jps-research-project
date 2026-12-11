@@ -3,6 +3,7 @@
 #include "jps.h"
 #include "online_jump_point_locator2.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 // computes the forced neighbours of a node.
 // for a neighbour to be forced we must check that 

@@ -1,4 +1,5 @@
 #include "sipp/sipp_expansion_policy.h"
+#include <cstdint>
 
 warthog::sipp_expansion_policy::sipp_expansion_policy(
     warthog::sipp_gridmap* sipp_map) : sipp_map_(sipp_map)

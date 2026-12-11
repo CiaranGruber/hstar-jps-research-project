@@ -1,5 +1,6 @@
 #include "domains/xy_graph.h"
 #include "util/timer.h"
+#include <cstdint>
 
 void
 warthog::graph::gridmap_to_xy_graph(

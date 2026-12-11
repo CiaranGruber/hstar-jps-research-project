@@ -1,5 +1,6 @@
 #include "cpd.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 
 void

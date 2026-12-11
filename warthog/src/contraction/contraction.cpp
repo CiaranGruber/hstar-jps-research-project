@@ -10,6 +10,7 @@
 #include <algorithm>
 #include <stack>
 #include <vector>
+#include <cstdint>
 
 void
 warthog::ch::write_node_order(const char* filename, std::vector<uint32_t>& order)

@@ -15,6 +15,7 @@
 #include "search/expansion_policy.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog{
 

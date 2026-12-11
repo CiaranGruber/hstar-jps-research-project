@@ -18,6 +18,7 @@
 #include <sstream>
 #include <unordered_map>
 #include <memory>
+#include <cstdint>
 
 void blockmap_access_test();
 void gridmap_access_test();

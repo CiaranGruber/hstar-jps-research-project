@@ -2,6 +2,7 @@
 #define WARTHOG_PROBLEM_INSTANCE_H
 
 #include "search_node.h"
+#include <cstdint>
 
 namespace warthog
 {

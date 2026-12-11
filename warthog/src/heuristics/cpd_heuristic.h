@@ -21,6 +21,7 @@
 
 #include <climits>
 #include <stack>
+#include <cstdint>
 
 namespace warthog
 {

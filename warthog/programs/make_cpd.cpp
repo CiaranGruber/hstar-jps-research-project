@@ -16,6 +16,7 @@
 #include "oracle_listener.h"
 #include "log.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 std::vector<warthog::sn_id_t>
 modulo(size_t num, size_t mod, size_t node_count)

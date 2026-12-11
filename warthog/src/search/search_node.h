@@ -12,6 +12,7 @@
 #include "jps.h"
 
 #include <iostream>
+#include <cstdint>
 
 namespace warthog
 {

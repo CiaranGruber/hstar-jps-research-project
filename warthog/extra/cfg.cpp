@@ -1,4 +1,5 @@
 #include "cfg.h"
+#include <cstdint>
 
 warthog::util::cfg::cfg()
 {

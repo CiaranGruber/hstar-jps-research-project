@@ -21,6 +21,7 @@
 #include "mapf/cbs.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

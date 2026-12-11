@@ -1,5 +1,6 @@
 #include "euclidean_heuristic.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 warthog::euclidean_heuristic::euclidean_heuristic(warthog::graph::xy_graph* g) 
 { 

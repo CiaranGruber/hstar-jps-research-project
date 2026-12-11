@@ -26,6 +26,7 @@
 #include <vector>
 #include <fstream>
 #include <iostream>
+#include <cstdint>
 
 namespace warthog
 {

@@ -25,6 +25,7 @@
 #include "graph.h"
 #include "graph_expansion_policy.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 namespace warthog
 {

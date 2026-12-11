@@ -14,6 +14,7 @@
 // @created: 2018-12-06
 //
 
+#include <cstdint>
 namespace warthog
 {
 namespace mapf

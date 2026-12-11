@@ -12,6 +12,7 @@
 
 #include "constants.h"
 #include "forward.h"
+#include <cstdint>
 
 namespace warthog
 {

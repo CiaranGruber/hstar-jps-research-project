@@ -1,4 +1,5 @@
 #include "problem_instance.h"
+#include <cstdint>
 
 uint32_t warthog::problem_instance::instance_counter_ = 0;
 

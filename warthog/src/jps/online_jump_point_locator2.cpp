@@ -4,6 +4,7 @@
 
 #include <cassert>
 #include <climits>
+#include <cstdint>
 
 warthog::jps::online_jump_point_locator2::online_jump_point_locator2(
         warthog::gridmap* map) : map_(map)//, jumplimit_(UINT32_MAX)

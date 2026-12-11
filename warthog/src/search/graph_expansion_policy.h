@@ -19,6 +19,7 @@
 #include "xy_graph.h"
 #include "problem_instance.h"
 #include "search_node.h"
+#include <cstdint>
 
 namespace warthog
 {

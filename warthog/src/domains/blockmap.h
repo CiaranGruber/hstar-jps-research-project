@@ -15,6 +15,7 @@
 #include "gridmap.h"
 
 #include <iostream>
+#include <cstdint>
 
 namespace warthog
 {

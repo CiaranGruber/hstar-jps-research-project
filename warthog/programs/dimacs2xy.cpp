@@ -8,6 +8,7 @@
 #include <numeric>
 #include <iostream>
 #include <filesystem>
+#include <cstdint>
 
 // Reorder the edges of a node to match their bearing wrt North
 //

@@ -2,6 +2,7 @@
 #include "fch_bb_expansion_policy.h"
 #include "xy_graph.h"
 #include "search_node.h"
+#include <cstdint>
 
 warthog::fch_bb_expansion_policy::fch_bb_expansion_policy(warthog::label::dfs_labelling* lab)
     : expansion_policy(lab->get_ch_data()->g_->get_num_nodes()), 

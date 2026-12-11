@@ -10,6 +10,7 @@
 #include <algorithm>
 #include <functional>
 #include <utility>
+#include <cstdint>
 
 struct shortcut_t
 {

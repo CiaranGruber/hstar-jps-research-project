@@ -1,4 +1,5 @@
 #include "cpd_graph_expansion_policy.h"
+#include <cstdint>
 
 
 void 

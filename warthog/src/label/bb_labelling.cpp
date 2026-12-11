@@ -8,6 +8,7 @@
 #include "util/workload_manager.h"
 
 #include <algorithm>
+#include <cstdint>
 
 struct shared_data
 {

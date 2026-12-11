@@ -1,6 +1,7 @@
 #include "gridmap_expansion_policy.h"
 #include "helpers.h"
 #include "problem_instance.h"
+#include <cstdint>
 
 warthog::gridmap_expansion_policy::gridmap_expansion_policy(
 		warthog::gridmap* map, bool manhattan)

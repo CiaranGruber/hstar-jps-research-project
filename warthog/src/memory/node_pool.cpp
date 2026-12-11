@@ -1,6 +1,7 @@
 #include "node_pool.h"
 #include "helpers.h"
 #include "search_node.h"
+#include <cstdint>
 
 warthog::mem::node_pool::node_pool(size_t num_nodes)
 	: blocks_(0)

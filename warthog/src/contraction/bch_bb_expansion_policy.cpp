@@ -3,6 +3,7 @@
 #include "contraction.h"
 #include "problem_instance.h"
 #include "search_node.h"
+#include <cstdint>
 
 warthog::bch_bb_expansion_policy::bch_bb_expansion_policy(
         warthog::label::dfs_labelling* lab, bool backward)

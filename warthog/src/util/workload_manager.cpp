@@ -1,4 +1,5 @@
 #include "workload_manager.h"
+#include <cstdint>
 
 warthog::util::workload_manager::workload_manager(size_t num_elements) 
 {

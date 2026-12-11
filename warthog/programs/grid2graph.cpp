@@ -6,6 +6,7 @@
 #include <errno.h>
 #include <iostream>
 #include <memory>
+#include <cstdint>
 
 void
 help()

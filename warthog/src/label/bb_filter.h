@@ -20,6 +20,7 @@
 #include "forward.h"
 #include "geom.h"
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

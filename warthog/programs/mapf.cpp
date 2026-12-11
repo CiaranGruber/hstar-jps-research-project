@@ -34,6 +34,7 @@
 #include <memory>
 
 #include "time_constraints.h"
+#include <cstdint>
 
 // check computed solutions are optimal
 int checkopt = 0;

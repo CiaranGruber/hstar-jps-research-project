@@ -1,6 +1,7 @@
 #include "cpd.h"
 #include "graph_oracle.h"
 #include "helpers.h"
+#include <cstdint>
 
 // When we store a first move table we compress 8 (4 bit) firstmoves into one
 // `rle_run32`.

@@ -15,6 +15,7 @@
 #ifndef WARTHOG_TIMER_H
 #define WARTHOG_TIMER_H
 
+#include <cstdint>
 #ifdef OS_MAC
 //#include <CoreServices/CoreServices.h>
 #include <mach/mach.h>

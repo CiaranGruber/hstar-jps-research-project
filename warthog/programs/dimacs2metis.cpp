@@ -2,6 +2,7 @@
 #include "contraction.h"
 #include "dimacs_parser.h"
 #include <iostream>
+#include <cstdint>
 
 void
 help()

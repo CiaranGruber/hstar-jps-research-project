@@ -25,6 +25,7 @@
 #include "search/search_node.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

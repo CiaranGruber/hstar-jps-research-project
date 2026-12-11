@@ -4,6 +4,7 @@
 
 #include <cassert>
 #include <climits>
+#include <cstdint>
 
 warthog::jpst_locator::jpst_locator(warthog::jpst_gridmap* jpst_map)
 	: jpst_gm_(jpst_map)

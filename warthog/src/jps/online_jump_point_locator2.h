@@ -17,6 +17,7 @@
 #include "jps.h"
 #include <vector>
 #include "gridmap.h"
+#include <cstdint>
 
 namespace warthog
 {

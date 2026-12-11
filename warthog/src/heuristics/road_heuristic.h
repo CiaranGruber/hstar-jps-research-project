@@ -8,6 +8,7 @@
 #include "constants.h"
 #include "geography.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 namespace warthog
 {

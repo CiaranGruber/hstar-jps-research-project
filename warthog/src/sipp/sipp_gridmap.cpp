@@ -1,5 +1,6 @@
 #include "sipp/sipp_gridmap.h"
 #include <algorithm>
+#include <cstdint>
 
 warthog::sipp_gridmap::sipp_gridmap(warthog::gridmap* gm)
     : gm_(gm)

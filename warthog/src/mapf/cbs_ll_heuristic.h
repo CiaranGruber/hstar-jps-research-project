@@ -22,6 +22,7 @@
 #include "gridmap.h"
 #include "pqueue.h"
 #include <unordered_map>
+#include <cstdint>
 
 namespace warthog
 {

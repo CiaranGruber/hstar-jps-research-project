@@ -1,4 +1,5 @@
 #include "mapf/plan.h"
+#include <cstdint>
 
 
 // load an existing plan

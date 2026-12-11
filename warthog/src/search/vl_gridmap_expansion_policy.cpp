@@ -1,6 +1,7 @@
 #include "helpers.h"
 #include "problem_instance.h"
 #include "vl_gridmap_expansion_policy.h"
+#include <cstdint>
 
 warthog::vl_gridmap_expansion_policy::vl_gridmap_expansion_policy(
 		warthog::vl_gridmap* map) 

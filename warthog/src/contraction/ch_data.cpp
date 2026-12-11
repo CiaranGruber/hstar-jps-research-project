@@ -1,4 +1,5 @@
 #include "ch_data.h"
+#include <cstdint>
 
 std::ofstream&
 warthog::ch::operator<<(std::ofstream& fs_out, warthog::ch::ch_data& chd)

@@ -6,6 +6,7 @@
 #include <cstring>
 #include <inttypes.h>
 #include <stdio.h>
+#include <cstdint>
 
 warthog::offline_jump_point_locator::offline_jump_point_locator(
 		warthog::gridmap* map) : map_(map)

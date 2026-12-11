@@ -29,6 +29,7 @@
 //
 
 #include "xy_graph.h"
+#include <cstdint>
 
 namespace warthog
 {

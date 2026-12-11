@@ -33,6 +33,7 @@
 #include "labelled_gridmap.h"
 
 #include <memory>
+#include <cstdint>
 
 namespace warthog
 {

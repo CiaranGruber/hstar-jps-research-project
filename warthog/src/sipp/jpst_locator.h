@@ -17,6 +17,7 @@
 #include "jps/four_connected_jps_locator.h"
 #include "sipp/jpst_gridmap.h"
 #include "gridmap.h"
+#include <cstdint>
 
 namespace warthog
 {

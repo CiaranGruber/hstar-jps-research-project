@@ -46,6 +46,7 @@
 #include <memory>
 #include <sstream>
 #include <unordered_map>
+#include <cstdint>
 
 // check computed solutions are optimal
 int checkopt = 0;
@@ -110,7 +111,7 @@ run_experiments( warthog::search* algo, std::string alg_name,
         warthog::problem_instance pi(start_id, target_id, verbose);
         uint32_t expanded=0, reopen=0, heap_ops=0, touched=0, surplus=0;
         double nano_time = DBL_MAX;
-        for(uint32_t i = 0; i < nruns; i++)
+        for(uint32_t i = 0; i < (uint32_t)nruns; i++)
         {
             sol.reset();
             algo->get_path(pi, sol);
@@ -402,7 +403,7 @@ run_bch_backwards_only(warthog::util::cfg& cfg, warthog::dimacs_parser& parser,
         warthog::problem_instance pi(exp.source, warthog::INF32, verbose);
         uint32_t expanded=0, reopen=0, heap_ops=0, touched=0, surplus=0;
         double nano_time = DBL_MAX;
-        for(uint32_t i = 0; i < nruns; i++)
+        for(uint32_t i = 0; i < (uint32_t)nruns; i++)
         {
             sol.reset();
             alg.get_path(pi, sol);

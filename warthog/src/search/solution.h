@@ -11,6 +11,7 @@
 #include <vector>
 #include <ostream>
 #include "constants.h"
+#include <cstdint>
 
 namespace warthog
 {

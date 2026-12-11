@@ -5,6 +5,7 @@
 
 #include <cstdlib>
 #include <cstring>
+#include <cstdint>
 
 static uint32_t head_offset = 0;
 static uint32_t tail_offset = 0;

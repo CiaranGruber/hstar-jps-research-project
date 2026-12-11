@@ -9,6 +9,7 @@
 #include "cpd_heuristic.h"
 #include "cpd_extractions.h"
 #include "cast.h"
+#include <cstdint>
 
 using namespace std;
 

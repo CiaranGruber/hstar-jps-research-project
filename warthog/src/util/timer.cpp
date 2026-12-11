@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "timer.h"
+#include <cstdint>
 
 warthog::timer::timer()
 {

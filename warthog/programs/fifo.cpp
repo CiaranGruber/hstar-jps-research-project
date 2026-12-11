@@ -38,6 +38,7 @@
 #include "solution.h"
 #include "timer.h"
 #include "xy_graph.h"
+#include <cstdint>
 
 typedef std::function<void(warthog::search*, config&)> conf_fn;
 typedef warthog::sn_id_t t_query;

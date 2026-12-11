@@ -24,6 +24,7 @@
 #include "sipp/sipp_gridmap.h"
 
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

@@ -25,6 +25,7 @@
 #include "search_node.h"
 
 #include <memory>
+#include <cstdint>
 
 namespace warthog
 {

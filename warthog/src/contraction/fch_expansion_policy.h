@@ -25,6 +25,7 @@
 #include "contraction.h"
 #include "expansion_policy.h"
 #include <vector>
+#include <cstdint>
 
 namespace warthog
 {

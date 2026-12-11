@@ -26,6 +26,7 @@
 #include "time_constraints.h"
 
 #include <memory>
+#include <cstdint>
 
 namespace warthog
 {

@@ -3,6 +3,7 @@
 
 #ifndef NDEBUG
 #define VERBOSE true
+#include <cstdint>
 #else
 #define VERBOSE false
 #endif

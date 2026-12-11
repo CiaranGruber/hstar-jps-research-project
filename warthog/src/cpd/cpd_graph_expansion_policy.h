@@ -14,6 +14,7 @@
 #include "expansion_policy.h"
 #include "graph_oracle.h"
 #include "search_node.h"
+#include <cstdint>
 
 namespace warthog
 {
